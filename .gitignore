@@ -1,0 +1,8 @@
+tests/books-local/
+HANDOFF.md
+__pycache__/
+*.pyc
+*-prep/
+*-check.html
+*-check.csv
+!docs/report.png
